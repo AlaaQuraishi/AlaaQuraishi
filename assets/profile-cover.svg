@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-labelledby="title">
+  <title id="title">Alaa Quraishi — Build smarter. Ship better.</title>
+  <rect width="880" height="260" rx="22" fill="#080B10"/>
+  <rect x="1" y="1" width="878" height="258" rx="21" fill="none" stroke="#31475B" stroke-width="2"/>
+  <g transform="translate(38 53) scale(.6)">
+    <rect x="3" y="3" width="250" height="250" rx="53" fill="#101923" stroke="#253D50" stroke-width="4"/>
+    <path d="M42 162 76 91h8l34 71M56 137h48" fill="none" stroke="#F1F6FB" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="170" cy="126" r="35" fill="none" stroke="#F1F6FB" stroke-width="12"/>
+    <path d="m177 143 29 29" stroke="#54CBFF" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <path d="M222 58v144" stroke="#31475B" stroke-width="2"/>
+  <path d="M258 70h42" stroke="#54CBFF" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="256" y="130" fill="#F1F6FB" font-size="55" font-weight="700">Alaa Quraishi</text>
+    <text x="258" y="182" fill="#54CBFF" font-size="34" font-weight="600">Build smarter. Ship better.</text>
+  </g>
+</svg>
