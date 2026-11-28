@@ -16,6 +16,8 @@ This profile repository contains the [English](./templates/README.md) and [Arabi
 
 My focus is release readiness, Android testing workflows, and automating repetitive checks. I design tools to explain what they checked and give developers enough context to act on the result.
 
+- **[LastMile Audit](https://github.com/AlaaQuraishi/lastmile-audit)**: a pre-release security gate for apps built with AI. It scans for leaked keys (including git history), open Firebase and Supabase rules, and client-trusted payments, then proves, fixes, and verifies each issue inside Claude Code or Codex. Free and open source under the MIT license.
+
 ## AI Skills & Agents
 
 I design reusable AI skills for scoped engineering tasks such as reviewing a change, preparing a release, and verifying documentation. I define the inputs, expected output, and checks for each workflow.
