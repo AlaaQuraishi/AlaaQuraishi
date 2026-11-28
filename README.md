@@ -1,17 +1,39 @@
-<img src="./assets/aq-mark.svg" width="96" height="96" alt="AQ monogram">
+![Alaa Quraishi — Build smarter. Ship better.](./assets/profile-cover.svg)
 
 # Alaa Quraishi
 
-Independent developer building mobile and web apps, open-source developer tools, and reusable AI skills.
+Independent software developer from Iraq. I build mobile and web applications and develop tools that make testing, automation, and releases easier to repeat.
 
-## What I build
+## About Me
 
-- **Developer tools** for release checks, testing, and day-to-day automation.
-- **AI skills** that turn recurring engineering tasks into repeatable workflows with clear inputs and verification steps.
-- **Mobile and web applications** with a focus on reliable sign-in, data sync, notifications, and deployment.
+I work across frontend development, Firebase backends, and release workflows. I document setup and verification so another developer can run the project and check a change locally.
 
-## How I work
+## Open Source Projects
 
-My work spans Firebase, Firestore, and GitHub Actions. I care about readable code, documented setup, and release steps that another developer can reproduce.
+This profile repository contains the [English](./templates/README.md) and [Arabic](./templates/README.ar.md) README templates for documenting tools and projects. My open-source releases will be listed under [Repositories](https://github.com/AlaaQuraishi?tab=repositories) with setup instructions, usage examples, and a license.
 
-If you find a bug or have a concrete improvement in mind, open an issue in the relevant repository. A short description and steps to reproduce are a good starting point.
+## Developer Tools
+
+My focus is release readiness, Android testing workflows, and automating repetitive checks. I design tools to explain what they checked and give developers enough context to act on the result.
+
+## AI Skills & Agents
+
+I design reusable AI skills for scoped engineering tasks such as reviewing a change, preparing a release, and verifying documentation. I define the inputs, expected output, and checks for each workflow.
+
+## Mobile & Web Development
+
+I build Android apps and web experiences, including progressive web apps. I work on authentication, data sync, notifications, and deployment with Firebase.
+
+## Application Security
+
+My focus is defensive review, including Firestore rules, tenant isolation, access controls, and secret handling. I validate fixes against the roles and data boundaries the application is meant to enforce.
+
+## Technologies & Tools
+
+- **Web and mobile:** JavaScript, HTML, CSS, Android, and PWAs
+- **Backend:** Firebase Authentication, Cloud Firestore, and Cloud Functions
+- **Delivery:** Git, GitHub Actions, and Firebase Hosting
+
+## Contributions
+
+Issues and pull requests are welcome in English or Arabic. Use the relevant repository for bug reports and include the version, environment, and steps to reproduce. See the [contribution guide](./CONTRIBUTING.md) for documentation changes and pull requests.
